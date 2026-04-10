@@ -9,8 +9,7 @@
   </p>
 
   <a href="https://linkedin.com/in/LINKEDIN_TEMENMU"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:EMAIL_TEMENMU@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://LINK_PORTOFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-25292E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:wilbertsetiawan054@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
