@@ -44,18 +44,3 @@
 </p>
 
 <br/>
-
-### 📊 GitHub Activity
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB_TEMENMU&show_icons=true&theme=transparent&hide_border=true&title_color=2196F3&icon_color=2196F3&text_color=777777" alt="GitHub Stats" />
-</div>
-<br/>
-
-📈 GitHub Stats & Streak
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB_WILBERT&show_icons=true&theme=transparent&hide_border=true&title_color=2196F3&icon_color=2196F3&text_color=777777&count_private=true" alt="GitHub Stats" />
-
-  <br/>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME_GITHUB_WILBERT&theme=transparent&hide_border=true&fire=2196F3&currStreakNum=2196F3&sideNums=777777&sideLabels=777777&dates=777777" alt="GitHub Streak" />
-</div>
