@@ -15,10 +15,6 @@
 <br/>
 
 📊 Most Used Languages
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_GITHUB_WILBERT&layout=compact&theme=transparent&hide_border=true&title_color=2196F3&text_color=777777&langs_count=6" alt="Top Langs" />
-</div>
-<div align="center">
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Hi+there!+%F0%9F%91%8B;I'm+a+Tech+Enthusiast;I+build+cool+things;Always+learning..." alt="Typing SVG" />
